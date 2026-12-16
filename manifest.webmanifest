@@ -1,0 +1,31 @@
+{
+ "name": "สตูดิโอรายงาน โดย นายณัฐวุฒิ โตะแปเราะ",
+ "short_name": "สตูดิโอรายงาน",
+ "description": "ทำรายงานกิจกรรมสวย ๆ แล้วดาวน์โหลดเป็น PDF",
+ "lang": "th",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17285c",
+ "theme_color": "#ffffff",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
