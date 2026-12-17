@@ -379,6 +379,8 @@ dialog{border-radius:16px}dialog::backdrop{background:rgba(14,24,58,.62);backdro
 .pg .crd{position:absolute;left:50%;bottom:3px;transform:translateX(-50%);z-index:9;font:500 10px/1.5 Anuphan,sans-serif;color:#3b4569;background:rgba(255,255,255,.9);border-radius:4px;padding:0 9px;white-space:nowrap}
 /* ลายเซ็นบนพื้นมืด: กลับเป็นหมึกขาวให้อ่านออก */
 .pg.dark .sg u img{filter:brightness(0) invert(1)}
+/* รูปผู้รายงานและป้ายชื่อต้องอยู่หน้ามาสคอตเสมอ */
+.pg .mas{z-index:2}.pg .pt,.pg .np{z-index:4}
 </style></head><body data-v="home">
 <header class="top"><button id="brand" aria-label="กลับหน้าแรก"><img id="mk" alt="" width="44" height="44"><span class="nm"><b>สตูดิโอรายงาน</b><span>โดย นายณัฐวุฒิ โตะแปเราะ</span></span></button>
 <nav class="hn" aria-label="เมนูหน้าแรก"><a href="#sGal" data-j="sGal">แม่แบบ</a><a href="#sPr" data-j="sPr">ราคา</a><a href="#sFq" data-j="sFq">คำถามที่พบบ่อย</a></nav>
@@ -685,7 +687,7 @@ const masFill=(s,t,S)=>s.ms&&!s.mk&&S.mas!=='none'&&(S.mas&&S.mas!=='auto'||t.ma
 function mkPage(t,K,S,v,hero,o,html,x={}){const L_=o==='L',w=L_?PH:PW,h=L_?PW:PH,s=SH[t.sh],cov=K==='cover',px=x.thumb?380:900;let g;
  const fk=S.flo==='none'?0:S.flo&&S.flo!=='auto'?S.flo:t.fl,pt=S.pt,dark=t.cs==='glass'&&!cov;
  if(cov){const q=CV[t.cv];g={...q[o]};if(!pt&&q[o+'0'])Object.assign(g,q[o+'0']);if(pt&&t.cv==='top')Object.assign(g,L_?{hero:[500,50,420,350],pt:[780,250,300,470]}:{hd:[60,560,400,400],pt:[470,500,300,500]});if(pt&&t.cv!=='top'&&t.cv!=='person'&&!CV[t.cv].both)g.hero=0;if(!pt)g.pt=0}
- else g=K==='one'?s[o]:{};
+ else g=K==='one'?{...s[o]}:{};
  const lt=cov?(CV[t.cv].back?CV[t.cv].lt:t.cb!=='dark'||t.cv==='band'):typeof s.lt==='object'?s.lt[o]:s.lt;
  const e=document.createElement('div');e.className=`pg ${K} o${o} cs-${t.cs} hs-${t.hs} st-${t.st} pf-${t.pf} ts-${lt&&t.ts==='metal'?'duo':!lt&&t.ts==='duo'?'plain':t.ts} sh-${t.sh}${dark?' dark':''}${lt?' lt':''}${(cov?CV[t.cv].ctr:s.ctr)?' ctr':''}${s.it&&!cov?' it':''}${s.big&&!cov?' big':''}${cov?` cv-${t.cv} cb-${t.cb}`:''}${fk&&K==='one'||t.sh==='full'?' sgb':''}${S.thaiNum?' thn':''}`;e._w=w;e._h=h;e.setAttribute('style',`width:${w}px;height:${h}px;${v.css}`);
  const c={...v.c,hero:hero.src,year:S.year,r:rng((S.seed||1)*97+t.sw*13+7),get u(){return tint(t.tx,v.c,t.tone,px)},get ul(){return tint(t.tx,v.c,'light',px)},get ub(){return tintB(t.tx,v.c,t.tone)},q:(n,tone)=>tint(n,v.c,tone||t.tone,px),qb:(n,tone)=>tintB(n,v.c,tone||t.tone),W:w,H:h},names=objs(S,t);
@@ -961,7 +963,7 @@ for(const[k,pr,ph]of[['mega',{P:[548,30,214,256],L:[58,6,190,206]},{P:[44,44,490
 /* ---------- ปกใหม่ ---------- */
 const CL0={hd:[56,44,520,500],pt:[626,40,440,650],np:[66,620,500,110]},mkC=(n,P_,o)=>({n,P:{...P_},L:{...CL0,...(o.L||{})},P0:o.P0||{hero:[110,470,574,400]},L0:{hero:[610,130,460,440]},...o,L:{...CL0,...(o.L||{})}});
 Object.assign(CV,{
- cstage:mkC('เวทีเกียรติยศ',{hd:[56,40,682,310],pt:[152,340,490,560],np:[97,948,600,114]},{ctr:1,ms:{P:[10,742,206,247],L:[566,486,180,216]},back:(c,w,h,L_)=>(L_?stg(c,846,676,1240):stg(c,397,884,1290))+(L_?veil(w,h,c,.94,0,0):veil(w,h*.56,c,.94,0)+(()=>{const[g,d]=G([[0,c.c1,0],[1,c.c1,.95]],0,0,0,1);return d+R(0,880,w,243,g)})()),L:{pt:[640,40,410,610]}}),
+ cstage:mkC('เวทีเกียรติยศ',{hd:[56,40,682,310],pt:[152,340,490,560],np:[97,948,600,114]},{ctr:1,ms:{P:[10,742,206,247],L:[540,496,172,206]},back:(c,w,h,L_)=>(L_?stg(c,846,676,1240):stg(c,397,884,1290))+(L_?veil(w,h,c,.94,0,0):veil(w,h*.56,c,.94,0)+(()=>{const[g,d]=G([[0,c.c1,0],[1,c.c1,.95]],0,0,0,1);return d+R(0,880,w,243,g)})()),L:{pt:[640,40,410,610]}}),
  cbell:mkC('กลีบแคแสดห่มปก',{hd:[60,34,674,390],pt:[187,452,420,470],np:[107,938,580,112]},{ctr:1,P0:{hero:[130,520,534,390]},ms:{P:[6,806,196,235],L:[980,560,140,168]},back:(c,w,h,L_)=>{const[g,d]=G([[0,'#fff'],[1,c.c4]],0,0,0,1);return d+R(0,0,w,h,g)+`<g opacity=".6">${FULL(c.q('petals','light'),w,h)}</g>`+bell(c,L_?h:w,L_?604:470,L_?84:88,L_?4:5,L_,w,w)},L:{hd:[46,44,490,480],pt:[676,40,400,640],np:[40,620,500,110]}}),
  cglass:mkC('แผ่นกระจกลอย',{hd:[98,588,598,320],pt:[177,74,440,520],np:[127,932,540,106]},{ctr:1,lt:1,P0:{hero:[110,110,574,440]},back:(c,w,h,L_)=>FULL(c.u,w,h)+(L_?orb(c,60,60,90)+orb(c,1060,720,110,c.c3)+orb(c,1080,60,44)+glass(c,44,40,w-88,h-80,46,.58):orb(c,70,160,110)+orb(c,740,980,130,c.c3)+orb(c,730,90,50)+orb(c,60,1020,46,c.c3)+glass(c,50,52,w-100,h-104,50,.58)),L:{hd:[84,70,500,470],pt:[620,66,410,610],np:[84,600,480,106]}}),
  crays:mkC('ตะวันฉายแสง',{hd:[54,44,686,330],pt:[147,380,500,550],np:[97,944,600,114]},{ctr:1,back:(c,w,h,L_,t)=>{const x=L_?846:397,y=L_?380:660,[g,d]=RG(c.c3,.9);return d+FULL(c.u,w,h)+R(0,0,w,h,c.c2,'opacity=".35"')+rays(c,x,y,26,1300,c.c3,.4)+C(x,y,L_?330:360,g)+C(x,y,L_?270:300,'#fff','opacity=".2"')+C(x,y,L_?226:250,'#fff','opacity=".25"')+(L_?veil(w,h,c,.86,0,0):veil(w,h*.42,c,.88,0))+(t.sky?sky(t.sky,w,h,c,.5):'')}}),
