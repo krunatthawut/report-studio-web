@@ -184,7 +184,7 @@ dialog{border-radius:16px}dialog::backdrop{background:rgba(14,24,58,.62);backdro
 @media(max-width:960px){.top{padding:8px 12px}.hn,body[data-v=home] .hn{display:none}body[data-v=home] #brand{margin-right:auto}.hero0{grid-template-columns:1fr;min-height:0}.htx{padding:34px 22px 0}.htx h1{font-size:clamp(35px,9.6vw,54px)}.ptl{width:150%;right:-25%;height:66%}.stg{height:430px}.stg #hm{height:420px;bottom:-34px}.stg .sh{width:160px;height:226px}.s1{left:-9%;top:20%}.s2{left:9%;top:9%}.s3{right:9%;top:8%}.s4{right:-9%;top:20%}.pleat{height:46px}
 .rw{padding:50px 0 40px}.rwh{grid-template-columns:1fr;margin-bottom:18px}.strip button{width:176px;height:249px}.rw.pro .strip button{width:210px;height:297px}.strip{gap:14px}.try{grid-template-columns:1fr;padding:52px 22px 40px}.tb{grid-template-columns:1fr 1fr;max-width:none}.tb button{font-size:16px;padding:8px 12px}.tv{height:470px}#tv{left:0;width:310px;height:438px}#tvm{height:290px;bottom:-40px;right:-14px}.pr0{padding:54px 22px 40px}.cmp{font-size:15.5px}.cmp :is(td,th){padding:11px 10px}.cmp tbody th{width:34%}.cmp thead b{font-size:26px}.cmp tfoot .b{font-size:15px;padding:6px 8px}.cmp thead .p{padding-top:16px}.fq{grid-template-columns:1fr;padding:40px 22px 60px}
 .pw0,.py,.g2{grid-template-columns:1fr}.ppv{width:150px;height:212px;margin:auto}.tbl thead{display:none}.tbl tr{display:block;padding:10px 0;border-bottom:1px solid #d5dcea}.tbl td{display:block;border:0;padding:3px 0}.tabs{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}.tabs button[aria-pressed=true]{background:var(--navy);color:#fff}.form{background:#fff}.adh .seg{margin-left:0;overflow-x:auto;flex-wrap:nowrap;max-width:100%}.adh .seg button{white-space:nowrap}.fnd .in{order:3}.kp{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.xsonly{display:block!important}#brand .nm b{font-size:16px;line-height:1.2}#brand{padding:0;gap:8px}.top{gap:6px}.top .b{padding:6px 12px;font-size:15px}#bAdm,body.mbr:not([data-v=home]) #bPro{display:none!important}body:not(.mbr) #brand .nm{display:block}}
+@media(max-width:620px){.xsonly{display:block!important}#brand .nm b{font-size:16px;line-height:1.2}#brand{padding:0;gap:8px}.top{gap:6px}.top .b{padding:6px 12px;font-size:15px}#bAdm{display:none!important}body:not(.mbr) #brand .nm{display:block}}
 @media print{#pr .wm{display:none}}
 .pw,.pk figure>div,.card .tw,.ppv{isolation:isolate}
 
@@ -362,9 +362,11 @@ body.lay .zm{bottom:calc(84px + env(safe-area-inset-bottom))}
 @media (prefers-reduced-motion:reduce){.mcta{transition:none}.fg li{transition:none}}
 @media(max-width:760px){.hstat{gap:18px}.trust{font-size:14px}.hnew{font-size:13.5px}}
 .fes0>.b{margin:12px clamp(22px,5.5vw,92px) 0;min-height:52px;padding:8px 26px;font-size:17.5px}
-@media(max-width:480px){body[data-v=home] #bPro{display:none}}
+
 /* แกลเลอรีลื่น */
-#cards .card{content-visibility:auto;contain-intrinsic-size:auto 420px}
+#cards .card{content-visibility:auto;contain-intrinsic-size:auto 120px auto 420px;min-width:0}
+@media(max-width:600px){#cards .card{contain-intrinsic-size:auto 120px auto 300px}}
+body:not([data-v=view]) #scr{overflow-x:hidden}
 #cards .tw{contain:strict;transform:translateZ(0)}#cards .tw>.pg{pointer-events:none}
 #cards .card:hover .tw{transform:translateY(-4px)}
 /* ปุ่มเริ่มสร้างรายงาน */
@@ -388,6 +390,27 @@ body.lay .fab{display:none}body:has(.mcta.on) .fab{bottom:calc(90px + env(safe-a
 .upk{text-align:center}.upk .upn{width:150px;height:150px;margin:-6px auto 4px}.upk p{font-size:17px;margin:0 0 6px}.upk .sm{font-size:14px;color:#667;margin-bottom:16px}.upk .jn{display:grid;gap:10px}.upk a.b{text-decoration:none;display:flex;align-items:center;justify-content:center}
 @media(max-width:600px){.fline{height:46px;min-width:46px}.fline svg{width:46px;height:46px}.ftop{width:44px;height:44px}}
 @media(min-width:961px){.zm{right:150px}}
+/* แถบโปรในแกลเลอรี */
+.gpro{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:12px 12px 12px 18px;border-radius:16px;background:linear-gradient(100deg,#14204b,#2b3f8f);color:#fff;box-shadow:0 8px 22px rgba(20,32,75,.22)}
+.gpro[hidden]{display:none}.gpi{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}.gpi b{font:700 17px var(--dp,Kanit),sans-serif}.gpi span{font-size:14px;opacity:.85}
+.gpb{background:linear-gradient(100deg,#ee4f17,#ff8a2b 55%,#ffc02e);color:#fff;font-weight:700;white-space:nowrap;min-height:46px;box-shadow:0 4px 14px rgba(238,79,23,.4)}.gpb small{font:800 13px var(--dp,Kanit);background:#fff;color:#c43a0c;border-radius:6px;padding:1px 6px;margin-left:4px}
+#bNew .l2{display:none}
+/* หัวเว็บบนมือถือ: โลโก้อย่างเดียว ปุ่มโปรเห็นชัดทุกหน้า */
+@media(max-width:620px){#brand .nm{display:none!important}#bPro{display:inline-flex;align-items:center;padding:0 12px;min-height:42px;font-size:15px}#bPro[hidden]{display:none}#bPro small{font-size:12px;padding:0 5px}
+ .top{gap:6px}.top .b{padding-left:11px;padding-right:11px}.gpro{padding:10px 10px 10px 14px;gap:10px}.gpi b{font-size:15.5px}.gpi span{font-size:12.5px}.gpb{min-height:42px;padding:0 12px}}
+@media(max-width:430px){#bNew .l1{display:none}#bNew .l2{display:inline}body[data-v=home] #bPro small{display:none}}
+@media(max-width:360px){#bPro small{display:none}#bNew svg{display:none}}
+/* ปุ่มโปร: สีทองพร้อมมงกุฎ แยกจากปุ่มสร้างรายงาน */
+#bPro{background:linear-gradient(100deg,#f5a400,#ffc93c 55%,#ffe08a);color:#3a2400;box-shadow:0 4px 14px rgba(245,164,0,.45);gap:6px;display:inline-flex;align-items:center}
+#bPro::before{content:"";width:18px;height:18px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z' fill='%233a2400'/%3E%3C/svg%3E") center/contain no-repeat}
+#bPro small{background:#3a2400;color:#ffd54f}#bPro[hidden]{display:none!important}
+.gpb{background:linear-gradient(100deg,#f5a400,#ffc93c 55%,#ffe08a);color:#3a2400;box-shadow:0 4px 14px rgba(245,164,0,.45)}.gpb small{background:#3a2400;color:#ffd54f}
+@media(max-width:620px){.bar{flex-wrap:wrap;overflow-x:visible;row-gap:8px}}
+@media(max-width:760px){#chips,#tones,#fsub{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);scrollbar-width:none}#chips::-webkit-scrollbar,#tones::-webkit-scrollbar{display:none}}
+@media(max-width:620px){.bar{position:static;padding-top:10px;padding-bottom:10px}.bar .seg button{padding-left:12px;padding-right:12px}}
+@media(max-width:620px){.bar label{font-size:12.5px!important;flex-direction:column;align-items:stretch;gap:3px!important;flex:1 1 calc(50% - 6px);min-width:0}.bar label select{width:100%;min-height:42px}
+ .bar .seg{flex:1 1 auto}.bar .seg button{flex:1}#bPal,#bObj,#bPtS,#bLay,#bRnd,.pn2 .b{flex:1 1 auto;justify-content:center}.pn2{display:flex;gap:8px;flex:1 1 100%}}
+@media(max-width:620px){.bar label select{width:100%!important;max-width:none!important}.zm{padding:2px}.zm button{min-width:34px;height:34px}#zmV{min-width:48px;font-size:13px}}
 </style><style id="pgs"></style><style id="rcss">.pg{--fs:1;--ink:#1d2230;--mut:#545c70;--head:var(--c1);--card:#fff;--line:rgba(30,40,80,.15);--ot:#fff;
  position:relative;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--fb),sans-serif;font-size:calc(15.5px*var(--fs));line-height:1.6;text-align:left;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-weight:400}
 .pg *{box-sizing:border-box;margin:0;padding:0}
@@ -574,7 +597,7 @@ body.lay .fab{display:none}body:has(.mcta.on) .fab{bottom:calc(90px + env(safe-a
 </style></head><body data-v="home">
 <header class="top"><button id="brand" aria-label="กลับหน้าแรก"><img id="mk" alt="" width="44" height="44"><span class="nm"><b>สตูดิโอรายงาน</b><span>โดย นายณัฐวุฒิ โตะแปเราะ</span></span></button>
 <nav class="hn" aria-label="เมนูหน้าแรก"><a href="#sGal" data-j="sGal">แม่แบบ</a><a href="#sHow" data-j="sHow">วิธีใช้</a><a href="#sPr" data-j="sPr">ราคา</a><a href="#sRef" data-j="sRef">ชวนเพื่อน</a><a href="#sFq" data-j="sFq">คำถามที่พบบ่อย</a></nav>
-<button class="b ico" id="bAnn" hidden aria-label="ดูประกาศ"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 10v4h3l6 4V6L7 10H4zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><i></i></button><button class="b" id="bAdm" hidden>ผู้ดูแล<i id="admN" hidden></i></button><button class="b yk" id="bPro" hidden>สมัครโปร</button><span class="asv mem" id="asv" aria-live="polite"></span><button class="b mem" id="bMy">ดีไซน์ของฉัน</button><button class="b" id="bAcc">เข้าสู่ระบบ</button><button class="b navy gst" id="bJoin">สมัครใช้ฟรี</button><button class="b fl" id="bNew"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>เริ่มสร้างรายงาน</span></button>
+<button class="b ico" id="bAnn" hidden aria-label="ดูประกาศ"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 10v4h3l6 4V6L7 10H4zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><i></i></button><button class="b" id="bAdm" hidden>ผู้ดูแล<i id="admN" hidden></i></button><button class="b yk" id="bPro" hidden>สมัครโปร</button><span class="asv mem" id="asv" aria-live="polite"></span><button class="b mem" id="bMy">ดีไซน์ของฉัน</button><button class="b" id="bAcc">เข้าสู่ระบบ</button><button class="b navy gst" id="bJoin">สมัครใช้ฟรี</button><button class="b fl" id="bNew"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="l1">เริ่มสร้างรายงาน</span><span class="l2">สร้างรายงาน</span></button>
 <button class="b hm-x mem hidexs" id="bSave">บันทึก</button>
 <div class="menu hm-x mem"><button class="b navy" id="bDl" aria-expanded="false">ดาวน์โหลด</button><div id="mDl" hidden><button data-x="pdf"><b>ไฟล์ PDF</b><span>ขนาด A4 ส่งหรือพิมพ์ได้ทันที</span></button><button data-x="jpg"><b>ไฟล์ภาพ JPG</b><span>ส่งในไลน์หรือโพสต์เพจ</span></button><button data-x="print"><b>สั่งพิมพ์</b><span>ตัวอักษรคมสุด เหมาะกับคอมพิวเตอร์</span></button><button data-x="save" class="xsonly"><b>บันทึกไว้แก้ต่อ</b><span>เปิดแก้ได้จากทุกเครื่อง</span></button></div></div></header>
 <p class="ntc" id="ntc" hidden></p>
@@ -609,7 +632,7 @@ body.lay .fab{display:none}body:has(.mcta.on) .fab{bottom:calc(90px + env(safe-a
 <main class="form" id="form"></main>
 <section class="stage"><div class="scr" id="scr"><div class="bar"><div class="seg vw mem" role="group" aria-label="มุมมอง"><button data-v="gal">เลือกแบบ</button><button data-v="view">ดูรายงาน</button></div><div class="seg" role="group" aria-label="รูปแบบเล่ม"><button data-m="one">หน้าเดียว</button><button data-m="book">เป็นเล่ม มีปก</button></div><div class="seg" role="group" aria-label="แนวกระดาษ"><button data-o="P">แนวตั้ง</button><button data-o="L">แนวนอน</button></div><button class="b" id="bRnd">สุ่มแบบ</button>
 <span id="tune" style="display:contents"><span class="pn2"><button class="b" id="bPv">แบบก่อนหน้า</button><button class="b" id="bNx">แบบถัดไป</button></span><button class="b" id="bPal"><i id="palI"></i>ชุดสี</button><button class="b" id="bPtS">แต่งรูปผู้รายงาน</button><label>ตัวอักษร <select id="selF"></select></label><label>ภาพหลัก <select id="selH"><option value="photo">รูปแรกของฉัน</option><option value="cus">เลือกภาพอื่น...</option><option value="school">ป้ายโรงเรียน</option><option value="none">ภาพประกอบ</option></select></label><label>ดอกไม้ <select id="selFl"></select></label><label>น้องแคแสด <select id="selM"></select></label><button class="b" id="bObj">ภาพประกอบ</button><input type="file" id="fCu" accept="image/*" hidden></span></div>
-<p class="sample" id="smp" hidden>กำลังแสดงข้อมูลตัวอย่าง เริ่มพิมพ์ชื่อกิจกรรม แล้วทุกแบบจะเปลี่ยนเป็นข้อมูลของคุณ</p><div id="gal"><div class="fnd"><div class="seg" id="tier" role="group" aria-label="ชนิดแม่แบบ"><button data-k="">ทุกแบบ</button><button data-k="free">ฟรี</button><button data-k="pro">โปร</button></div><input class="in" type="search" id="tq" placeholder="ค้นหา เช่น แคแสด กระจก เทา-แดง" aria-label="ค้นหาแบบ"><button class="b" id="fvB" aria-pressed="false">รายการโปรด</button><b id="cnt"></b></div><div class="chips" id="chips"></div><div class="chips tn" id="tones"></div><div class="gal" id="cards"></div></div><div class="pages" id="pages"></div></div></section>
+<p class="sample" id="smp" hidden>กำลังแสดงข้อมูลตัวอย่าง เริ่มพิมพ์ชื่อกิจกรรม แล้วทุกแบบจะเปลี่ยนเป็นข้อมูลของคุณ</p><div id="gal"><div class="gpro" id="gPro" hidden><div class="gpi"><b>ปลดล็อกแบบโปรทั้งหมด</b><span id="gProT">ทุกแบบ ไม่มีลายน้ำ ดาวน์โหลดไม่จำกัด</span></div><button class="b gpb" id="gProB">สมัครโปร <small id="gProP">49.-</small></button></div><div class="fnd"><div class="seg" id="tier" role="group" aria-label="ชนิดแม่แบบ"><button data-k="">ทุกแบบ</button><button data-k="free">ฟรี</button><button data-k="pro">โปร</button></div><input class="in" type="search" id="tq" placeholder="ค้นหา เช่น แคแสด กระจก เทา-แดง" aria-label="ค้นหาแบบ"><button class="b" id="fvB" aria-pressed="false">รายการโปรด</button><b id="cnt"></b></div><div class="chips" id="chips"></div><div class="chips tn" id="tones"></div><div class="gal" id="cards"></div></div><div class="pages" id="pages"></div></div></section>
 <nav class="tabs" aria-label="ขั้นตอน"><button data-v="form">กรอกข้อมูล</button><button data-v="gal">เลือกแบบ</button><button data-v="view">ดูรายงาน</button></nav>
 <div id="mz" aria-hidden="true"></div><div id="pr"></div><div id="veil" aria-hidden="true"><p>แตะเพื่อดูต่อ</p></div><dialog id="dlg"></dialog><dialog id="annD" class="ann"></dialog>
 
@@ -2278,6 +2301,8 @@ function zPaint(){const b=$('#zmV');if(b)b.textContent=Math.round(ZM*100)+'%';do
  $('#fg').innerHTML=F.map(f=>`<li>${ILL(f[0],c,'fi')}<b>${f[1]}${f[3]?' <span class="nwt">โปร</span>':''}</b><p>${f[2]}</p></li>`).join('');
  /* ปุ่มสมัครติดล่างจอ แสดงเมื่อเลื่อนผ่านหัวเว็บ บนจอเล็ก */
  const m=$('#mcta'),h=$('#home');const chk=()=>{const on=innerWidth<=760&&view==='home'&&!user&&h.scrollTop>420;m.classList.toggle('on',on);m.setAttribute('aria-hidden',!on)};h.addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);const r0=render;render=function(){r0();chk()}})();
+/* แถบชวนสมัครโปรในหน้าเลือกแบบ */
+(()=>{const g=$('#gPro');const paint=()=>{const on=!pro();g.hidden=!on;if(on){const n=TPL.filter(t=>!isFree(t)).length;$('#gProT').textContent=`${Number(Math.floor(n/100)*100).toLocaleString('th-TH')}+ แบบโปร ไม่มีลายน้ำ ดาวน์โหลดไม่จำกัด`;$('#gProP').textContent=`${INF.price||49}.-`}};$('#gProB').onclick=()=>pro()?account():payDlg();const r0=render;render=function(){r0();paint()};paint()})();
 </script>
 <script>/* ===== ปุ่มลอยมุมล่างซ้าย: ติดต่อทางไลน์ และกลับขึ้นด้านบน ===== */
 (()=>{const LINE_URL='https://line.me/ti/p/fVBYG4jL7M';
